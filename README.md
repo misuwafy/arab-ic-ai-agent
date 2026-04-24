@@ -46,8 +46,8 @@ User → Streamlit UI → ArabicAgent → OpenAI API (GPT-4o-mini)
 ### 1. Clone the repo
 
 ```bash
-git clone https://github.com/misuwafy/arabic-ai-agent.git
-cd arabic-ai-agent
+git clone https://github.com/misuwafy/arab-ic-ai-agent.git
+cd arab-ic-ai-agent
 ```
 
 ### 2. Install dependencies
